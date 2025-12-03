@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Hii maven]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-12-03T12:11:36 IST" name="Default suite" finished-at="2025-12-03T12:11:36 IST" duration-ms="92">
+    <groups>
+    </groups>
+    <test started-at="2025-12-03T12:11:36 IST" name="Default test" finished-at="2025-12-03T12:11:36 IST" duration-ms="92">
+      <class name="maven.MavenPracticeTest">
+        <test-method signature="mavenPracticeTest()[pri:0, instance:maven.MavenPracticeTest@27462a88]" started-at="2025-12-03T12:11:36 IST" name="mavenPracticeTest" finished-at="2025-12-03T12:11:36 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Hii maven]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- mavenPracticeTest -->
+      </class> <!-- maven.MavenPracticeTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
